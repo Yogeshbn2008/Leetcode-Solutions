@@ -63,6 +63,7 @@ Each problem directory includes:
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0887-super-egg-drop](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1360-number-of-days-between-two-dates](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1360-number-of-days-between-two-dates) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -119,6 +120,7 @@ Each problem directory includes:
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 ## String
 |  |
 | ------- |
@@ -247,6 +249,7 @@ Each problem directory includes:
 | [0611-valid-triangle-number](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0887-super-egg-drop](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Greedy
@@ -400,9 +403,26 @@ Each problem directory includes:
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Queue
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0950-reveal-cards-in-increasing-order) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
