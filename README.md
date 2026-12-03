@@ -63,6 +63,7 @@ Each problem directory includes:
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0887-super-egg-drop](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1360-number-of-days-between-two-dates](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1360-number-of-days-between-two-dates) |
@@ -208,6 +209,7 @@ Each problem directory includes:
 | [0611-valid-triangle-number](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0665-non-decreasing-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0665-non-decreasing-array) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0931-minimum-falling-path-sum](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1002-find-common-characters](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1002-find-common-characters) |
@@ -240,6 +242,7 @@ Each problem directory includes:
 | [0012-integer-to-roman](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0491-non-decreasing-subsequences](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1002-find-common-characters](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1002-find-common-characters) |
 | [2465-number-of-distinct-averages](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -386,6 +389,7 @@ Each problem directory includes:
 ## Counting
 |  |
 | ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1267-count-servers-that-communicate](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 ## Prefix Sum
 |  |
@@ -405,6 +409,7 @@ Each problem directory includes:
 ## Number Theory
 |  |
 | ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Queue
@@ -418,10 +423,12 @@ Each problem directory includes:
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
