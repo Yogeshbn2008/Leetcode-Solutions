@@ -63,6 +63,7 @@ Each problem directory includes:
 | [0342-power-of-four](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0887-super-egg-drop](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
@@ -89,6 +90,7 @@ Each problem directory includes:
 | [0342-power-of-four](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0476-number-complement) |
 | [0491-non-decreasing-subsequences](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
+| [0672-bulb-switcher-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1009-complement-of-base-10-integer](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1009-complement-of-base-10-integer) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -334,6 +336,7 @@ Each problem directory includes:
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -376,6 +379,7 @@ Each problem directory includes:
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
