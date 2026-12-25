@@ -58,6 +58,7 @@ Each problem directory includes:
 | [0012-integer-to-roman](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0062-unique-paths](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0062-unique-paths) |
 | [0273-integer-to-english-words](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -461,4 +462,8 @@ Each problem directory includes:
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
