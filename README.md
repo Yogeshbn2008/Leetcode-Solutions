@@ -161,6 +161,7 @@ Each problem directory includes:
 | [1844-replace-all-digits-with-characters](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
@@ -241,6 +242,7 @@ Each problem directory includes:
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2256-minimum-average-difference](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -270,6 +272,7 @@ Each problem directory includes:
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1002-find-common-characters](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1002-find-common-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2295-replace-elements-in-an-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -429,6 +432,7 @@ Each problem directory includes:
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1267-count-servers-that-communicate](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Prefix Sum
 |  |
 | ------- |
