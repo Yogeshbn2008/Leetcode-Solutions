@@ -280,6 +280,7 @@ Each problem directory includes:
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0887-super-egg-drop](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
@@ -486,4 +487,8 @@ Each problem directory includes:
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Yogeshbn2008/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
